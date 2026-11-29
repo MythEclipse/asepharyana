@@ -138,8 +138,8 @@
 <!--AI_ACTIVITY_START-->
 
 <ul>
-    <li>Push 1 commit ke <code>asepharyana/asep</code> (master): chore(mirror): drop dependabot config - it lives on the primary only</li>
     <li>Push 1 commit ke <code>asepharyana/llm</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
+    <li>Push 1 commit ke <code>asepharyana/asep</code> (master): chore(mirror): drop dependabot config - it lives on the primary only</li>
     <li>Push 1 commit ke <code>asepharyana/infra</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
     <li>Push 1 commit ke <code>asepharyana/scraper</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
     <li>Push 1 commit ke <code>asepharyana/TeleUploader</code> (main): chore(mirror): drop dependabot config - it lives on the primary only</li>
